@@ -1,0 +1,31 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "eas-android-build",
+			"type": "shell",
+			"command": "eas",
+			"args": [
+				"build",
+				"-p",
+				"android",
+				"--profile",
+				"production"
+			],
+			"group": "build"
+		},
+		{
+			"label": "eas-android-build",
+			"type": "shell",
+			"command": "eas",
+			"args": [
+				"build",
+				"-p",
+				"android",
+				"--profile",
+				"production"
+			],
+			"group": "build"
+		}
+	]
+}
